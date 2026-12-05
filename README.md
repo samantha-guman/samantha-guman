@@ -1,11 +1,6 @@
-## Hi there 👋
+# Hi, I'm Emmanuella Opoku  
 
-<!--
-**samantha-guman/samantha-guman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-# 👋 Hi, I'm Emmanuella Opoku  
-
-🎯 **Data Analyst | Python & Excel Enthusiast | Power BI **  
+🎯 **Data Analyst | Python, SQL, Excel & Power BI**  
 
 Welcome to my GitHub portfolio! I love turning data into insights and building clean, well-documented projects that tell a story.  
 
@@ -13,15 +8,18 @@ Welcome to my GitHub portfolio! I love turning data into insights and building c
 
 ## 🚀 Featured Projects  
 
-### 🥘 [Tasty Bites Restaurant Analysis](https://github.com/samantha-guman/My-First-DAQ-Project)
+### 🥘 [Tasty Bites Restaurant Analysis](https://github.com/samantha-guman/my-first-daq-project)
 Data cleaning and business insights using **Excel**, **Python (Pandas)**, and **Power BI**.  
 🔹 Focus: Customer behavior, promotions, and weather impact on sales.  
 
 ### 🧮 [FizzBuzz in Python](https://github.com/samantha-guman/fizzbuzz-python)
-Simple and elegant implementation of the classic FizzBuzz challenge.  
-🔹 Focus: Control flow and beginner-friendly logic structure.  
+Python implementation of the classic FizzBuzz challenge.  
+🔹 Focus: Control flow and control flow and reusable functions.  
 
 ---
+
+### [Road Traffic Accidents Analysis](projects/road-traffic-accident-analysis.md)
+Research project in progress: accident trends, contributing factors and prevention strategies.
 
 ## 🧰 Skills  
 - **Languages:** Python, SQL, DAX  
@@ -46,5 +44,3 @@ Simple and elegant implementation of the classic FizzBuzz challenge.
 ⚡ **Fun Fact:** I love cooking and enjoy R&B music while working on data projects 🎶  
 
 ⭐ *Thanks for visiting! Feel free to explore my repositories and connect with me.*
-
--->
